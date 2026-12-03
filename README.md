@@ -74,15 +74,17 @@ const priyanshu = {
 
 <br/>
 
-## 🚀 Featured Projects
+## 🚇 Project Metro
 
-| Project | Description | Tech Stack | Status |
-|---|---|---|---|
-| **[Regex Studio](https://regex-studio-seven.vercel.app)** | Interactive regex builder & tester with real-time match highlighting | React, Vite, Node.js, Express | 🟢 [Live](https://regex-studio-seven.vercel.app) |
-| **[stegokit](https://stegokit.vercel.app/)** | Hides and secures text/images inside pictures with real analysis, one click | React, Vite, Node.js, Express, LSB-2 | 🟢 [Live](https://stegokit.vercel.app/) |
-| **VibeStream** | Multimedia app — messaging, curated news, music streaming, reels, podcasts | HTML, CSS, JavaScript | 🟡 In Progress |
-| **[Ren Lang](https://renlang.vercel.app)** | Custom programming language with a browser-based playground | TBD | 🟢 [Live](https://renlang.vercel.app) |
-| **Tru Lens** | Full-stack project exploring real-time data pipelines | TBD | 🟡 In Progress |
+<p align="center">
+  <img src="./assets/project-metro.svg" alt="Metro map: each line is a language, each stop is one of my projects" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://regex-studio-seven.vercel.app"><b>Regex Studio</b></a> — regex builder &amp; tester with live match highlighting &nbsp;·&nbsp;
+  <a href="https://stegokit.vercel.app/"><b>stegokit</b></a> — hide text/images inside pictures (LSB-2) &nbsp;·&nbsp;
+  <a href="https://renlang.vercel.app"><b>Ren Lang</b></a> — custom language with a browser playground
+</p>
 
 <p align="center"><i>More on my <a href="https://github.com/priyansx2233">GitHub profile</a></i></p>
 

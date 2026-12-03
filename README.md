@@ -77,7 +77,7 @@ const priyanshu = {
 ## 🚇 Project Metro
 
 <p align="center">
-  <img src="./assets/project-metro.svg" alt="Metro map: each line is a language, each stop is one of my projects" width="100%" />
+  <img src="./project-metro.svg" alt="Metro map: each line is a language, each stop is one of my projects" width="100%" />
 </p>
 
 <p align="center">

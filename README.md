@@ -96,7 +96,7 @@ const priyanshu = {
   <a href="mailto:priyanshuojha291@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <a href="https://leetcode.com/priyansx_2233" target="_blank">
+  <a href="https://leetcode.com/u/priyansx2233/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
   <a href="https://github.com/priyansx2233" target="_blank">
